@@ -6,5 +6,3 @@
 - Tệp sử dụng: `bank-full.csv` (phân tách bằng dấu `;`)
 - Theo tài liệu UCI: 45.211 dòng, 16 đặc trưng và 1 nhãn `y`
 - Ngày tải, SHA-256, chất lượng dữ liệu: do `python src/data.py` ghi vào `data/quality_report.json`
-
-Không commit tệp CSV; chạy script để tải lại.
