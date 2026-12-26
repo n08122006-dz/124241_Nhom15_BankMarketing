@@ -1,6 +1,6 @@
 # Tuần 2: dữ liệu và baseline
 
-## Cách chia (chờ GV xác nhận)
+## Cách chia 
 Theo thứ tự dòng trong `bank-full.csv` (tệp được sắp theo thời gian): 60% train, 20% validation, 20% test.
 Lý do: mô phỏng việc huấn luyện trên quá khứ để dự đoán các cuộc gọi sau.
 
