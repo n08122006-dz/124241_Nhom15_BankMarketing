@@ -1,3 +1,4 @@
+"""Tải bank-full.csv từ UCI, kiểm tra schema và ghi báo cáo chất lượng."""
 import datetime, hashlib, io, json, urllib.request, zipfile
 from pathlib import Path
 import pandas as pd

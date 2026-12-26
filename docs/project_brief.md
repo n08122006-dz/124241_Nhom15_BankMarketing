@@ -1,6 +1,6 @@
 ---
 title: "Project Brief – Đánh giá chiến dịch gửi tiền có kỳ hạn trước cuộc gọi"
-subtitle: "Project 07 · Lớp 124241 · Nguyễn Ngọc Nam (12424023) và Lê Quang Linh"
+subtitle: "Project 07 · Lớp 124241 · Nguyễn Ngọc Nam (12424023) và Lê Quang Linh ([MSSV])"
 ---
 
 # 1. Bối cảnh và người dùng
@@ -16,7 +16,7 @@ Với thông tin có trước khi gọi, mô hình phân loại có cải thiệ
 - **Đầu vào:** thông tin khách hàng, lịch sử liên hệ, lịch gọi dự kiến. Loại `duration` vì chỉ biết sau cuộc gọi.
 - **Đầu ra:** xác suất đăng ký và gợi ý ưu tiên theo ngưỡng.
 
-# 4. Tiêu chí thành công
+# 4. Tiêu chí thành công (đề xuất, chốt trước khi xem test)
 - PR-AUC đạt ít nhất 2 lần tỷ lệ lớp dương của tập đang đánh giá.
 - Khi gọi 20% khách hàng có điểm cao nhất, recall ít nhất 35% (gọi ngẫu nhiên kỳ vọng 20%).
 - Báo cáo precision, recall, F1 và confusion matrix tại ít nhất 3 ngưỡng.
@@ -43,8 +43,8 @@ Logistic Regression (chính), cây quyết định nông (so sánh); web 3 màn 
 # 9. Phân công ban đầu
 | Việc | Phụ trách | Kiểm tra chéo |
 |---|---|---|
-| Dữ liệu, EDA | Nam | Thành viên 2 |
-| Baseline, đánh giá | Thành viên 2 | Nam |
-| Mô hình chính | Nam | Thành viên 2 |
-| API, giao diện | Thành viên 2 | Nam |
+| Dữ liệu, EDA | Nam | Linh |
+| Baseline, đánh giá | Linh | Nam |
+| Mô hình chính | Nam | Linh |
+| API, giao diện | Linh | Nam |
 | Báo cáo, slide | Cả hai | Cả hai |
