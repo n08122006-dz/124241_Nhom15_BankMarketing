@@ -17,7 +17,7 @@ Lý do: mô phỏng việc huấn luyện trên quá khứ để dự đoán cá
 - [ ] EDA chỉ đọc train; baseline chỉ đọc validation
 - [ ] Chưa dùng test cho bất kỳ quyết định nào
 
-## Nhận xét (nhóm tự viết sau khi chạy)
-- EDA:
-- Baseline:
-- Tỷ lệ đăng ký của train và validation khác nhau thế nào:
+## Nhận xét
+- EDA: Tỷ lệ đăng ký trên train là [..]%, dữ liệu mất cân bằng nên không dùng accuracy để kết luận. Nghề có tỷ lệ đăng ký cao nhất là [..], thấp nhất là [..]. Đây là tương quan quan sát được, chưa phải quan hệ nhân quả.
+- Baseline: "Tất cả âm tính" đạt accuracy [..] nhưng recall và F1 bằng 0, tức là không tìm được khách hàng nào đăng ký. Gọi ngẫu nhiên 20% khách đạt precision [..], recall [..]. Mô hình chính cần vượt mức này ở cùng tỷ lệ gọi.
+- Tỷ lệ đăng ký của train là [..]%, của validation là [..]%. [Chênh lệch nhiều / không đáng kể], cần lưu ý khi chọn ngưỡng và diễn giải kết quả.
