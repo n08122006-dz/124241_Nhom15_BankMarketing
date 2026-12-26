@@ -1,6 +1,6 @@
 ---
 title: "Project Brief – Đánh giá chiến dịch gửi tiền có kỳ hạn trước cuộc gọi"
-subtitle: "Project 07 · Lớp 124241 · Nguyễn Ngọc Nam (12424023) và Lê Quang Linh ([MSSV])"
+subtitle: "Project 07 · Lớp 124241 · Nguyễn Ngọc Nam và Lê Quang Linh"
 ---
 
 # 1. Bối cảnh và người dùng
